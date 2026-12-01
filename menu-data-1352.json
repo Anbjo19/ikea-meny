@@ -1,11 +1,38 @@
 {
-  "generatedAt": "2026-11-30T14:38:42.594203Z",
+  "generatedAt": "2026-12-01T22:00:05.230492Z",
   "salesarea": "restaurant",
   "store": {
     "code": "1352",
     "name": "IKEA Østfold"
   },
   "categories": [
+    {
+      "slug": "breakfast",
+      "name": "Frokost",
+      "items": [
+        {
+          "categorySlug": "breakfast",
+          "category": "Frokost",
+          "name": "Engelsk Frokost",
+          "description": "Engelsk frokost serveres med eggerøre, bacon, pølse, tomatbønner, potetbåter, cherry tomater, sjampinjong og hvitløksbrød.",
+          "isSwedishClassic": false,
+          "regularPrice": null,
+          "regularPriceFormatted": null,
+          "familyPrice": null,
+          "familyPriceFormatted": null,
+          "isNew": false,
+          "isBti": false,
+          "commercialLabel": null,
+          "allergens": [
+            "Gluten",
+            "Egg",
+            "Melk"
+          ],
+          "allergensTraces": [],
+          "image": "https://iff-prd.aws.inter.ikea.net/api/23a9efbb-3497-4dbc-ab8a-79a71459edad/352f3736-c8e8-4351-883a-22cc1746295b/500w"
+        }
+      ]
+    },
     {
       "slug": "desserts-pastries",
       "name": "Bakverk, desserter og småkaker",

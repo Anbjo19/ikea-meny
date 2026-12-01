@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:38:42.584556Z",
+  "generatedAt": "2026-12-01T22:00:05.222260Z",
   "salesarea": "restaurant",
   "store": {
     "code": "091",
@@ -31,29 +31,6 @@
           ],
           "allergensTraces": [],
           "image": "https://iff-prd.aws.inter.ikea.net/api/06efe673-2952-4c17-abeb-29622b196884/ac56f57b-6efc-4bb9-a399-8ebf8202ca07/500w"
-        },
-        {
-          "categorySlug": "breakfast",
-          "category": "Frokost",
-          "name": "Frokosttallerken",
-          "description": "Serveres med ost, skinke, egg, paprika, salat og rundstykke.",
-          "isSwedishClassic": false,
-          "regularPrice": 59,
-          "regularPriceFormatted": "59,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": false,
-          "commercialLabel": null,
-          "allergens": [
-            "Gluten",
-            "Egg",
-            "Melk",
-            "Sesam",
-            "Soyabønner"
-          ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/23975eca-8a09-4d22-af33-99f307b30e58/4fcb5126-38f5-4123-bd2e-e6b330359801/500w"
         },
         {
           "categorySlug": "breakfast",
@@ -143,25 +120,6 @@
           ],
           "allergensTraces": [],
           "image": "https://iff-prd.aws.inter.ikea.net/api/5d045aa9-5238-4fb6-beb8-504a012289d0/86f5166e-83e4-4733-8dd8-5c649d771edf/500w"
-        },
-        {
-          "categorySlug": "mains",
-          "category": "Hovedretter",
-          "name": "Pinnekjøtt",
-          "description": "med stekte poteter og rotmos",
-          "isSwedishClassic": false,
-          "regularPrice": 299,
-          "regularPriceFormatted": "299,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": false,
-          "commercialLabel": null,
-          "allergens": [
-            "Melk"
-          ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/cd474548-535f-40c3-b7b1-58f6740c03a0/210690dc-7242-40b7-b241-3ecc3aa57b6c/500w"
         },
         {
           "categorySlug": "mains",
@@ -349,50 +307,6 @@
         {
           "categorySlug": "sandwiches-wraps",
           "category": "Smørbrød og wraps",
-          "name": "Baguette",
-          "description": "Serveres med ost, skinke, paprika, agurk og salat.",
-          "isSwedishClassic": false,
-          "regularPrice": 59,
-          "regularPriceFormatted": "59,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": true,
-          "commercialLabel": null,
-          "allergens": [
-            "Gluten",
-            "Egg",
-            "Melk"
-          ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/00cdbd74-359d-4be4-b21a-3d3442369a50/c7118401-ca07-4d4c-9441-ce7fbccf9c50/500w"
-        },
-        {
-          "categorySlug": "sandwiches-wraps",
-          "category": "Smørbrød og wraps",
-          "name": "Rekesmørbrød",
-          "description": "Serveres med egg og majones.",
-          "isSwedishClassic": true,
-          "regularPrice": 99,
-          "regularPriceFormatted": "99,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": false,
-          "commercialLabel": null,
-          "allergens": [
-            "Gluten",
-            "Skalldyr",
-            "Egg",
-            "Bløtdyr",
-            "Sennep"
-          ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/db00b69c-d6bd-4e77-a4a2-1ca935f2c09a/a00df057-5a4b-44f3-9f0e-11dbfae9036f/500w"
-        },
-        {
-          "categorySlug": "sandwiches-wraps",
-          "category": "Smørbrød og wraps",
           "name": "Wrap med gravet laks",
           "description": "Serveres med gravet laks, sennepsaus og salat.",
           "isSwedishClassic": false,
@@ -410,27 +324,6 @@
           ],
           "allergensTraces": [],
           "image": "https://iff-prd.aws.inter.ikea.net/api/2b38df26-2783-4bbb-ac1d-97f6f265ef60/3f37b65c-690f-4e55-9462-d111fed1227a/500w"
-        },
-        {
-          "categorySlug": "sandwiches-wraps",
-          "category": "Smørbrød og wraps",
-          "name": "Croissant med ost",
-          "description": "Croissant med ost og grønt",
-          "isSwedishClassic": false,
-          "regularPrice": 49,
-          "regularPriceFormatted": "49,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": true,
-          "commercialLabel": null,
-          "allergens": [
-            "Gluten",
-            "Egg",
-            "Melk"
-          ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/04db9fee-a0fc-4af6-b4f0-7da8c45df2ad/6d1b3302-0fd8-422e-981d-47d00338d333/500w"
         }
       ]
     },
@@ -463,8 +356,8 @@
           "name": "Gravet laks",
           "description": "Serveres med gravlakssaus og salat.",
           "isSwedishClassic": false,
-          "regularPrice": 79,
-          "regularPriceFormatted": "79,-",
+          "regularPrice": 49,
+          "regularPriceFormatted": "49,-",
           "familyPrice": null,
           "familyPriceFormatted": null,
           "isNew": false,
@@ -483,28 +376,6 @@
       "slug": "salads",
       "name": "Salater",
       "items": [
-        {
-          "categorySlug": "salads",
-          "category": "Salater",
-          "name": "Kalkunsalat",
-          "description": "Består av salatmiks, parmesan, kalkunkjøtt og cæsardressing. Pyntet med bladpersille.",
-          "isSwedishClassic": false,
-          "regularPrice": 119,
-          "regularPriceFormatted": "119,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": false,
-          "commercialLabel": null,
-          "allergens": [
-            "Egg",
-            "Fisk",
-            "Melk",
-            "Sennep"
-          ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/5af2e27b-e797-41e5-b24a-bce8838ab3bd/527d26ae-b063-4030-9c36-0b854f004974/500w"
-        },
         {
           "categorySlug": "salads",
           "category": "Salater",
@@ -781,8 +652,8 @@
           "name": "Svensk eplekake",
           "description": "Består av smuldrekake med marsipan, eplebiter, kanel og vaniljesaus.",
           "isSwedishClassic": false,
-          "regularPrice": 29,
-          "regularPriceFormatted": "29,-",
+          "regularPrice": 49,
+          "regularPriceFormatted": "49,-",
           "familyPrice": null,
           "familyPriceFormatted": null,
           "isNew": false,
@@ -908,23 +779,6 @@
       "slug": "cold-beverages",
       "name": "Kalde drikker",
       "items": [
-        {
-          "categorySlug": "cold-beverages",
-          "category": "Kalde drikker",
-          "name": "Hamar Julebrus 0,5L",
-          "description": "Hamar Lillehammer julebrus er synonymt med jul. Norges mest populære og svært tradisjonelle julebrus er en folkefavoritt vi forvalter med stor respekt. Jul er tiden for kos, og da kommer Hamar Lillehammer Julebrus til sin fulle rett. Med sin karakteristiske smak av champagnebrus og juleminner er den en sikker vinner når julen nærmer seg.",
-          "isSwedishClassic": false,
-          "regularPrice": 35,
-          "regularPriceFormatted": "35,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": false,
-          "commercialLabel": null,
-          "allergens": [],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/9f98991d-6231-4f15-9d6d-2bb1166be848/0a836800-67a1-482c-adc0-8809da1694fa/500w"
-        },
         {
           "categorySlug": "cold-beverages",
           "category": "Kalde drikker",
