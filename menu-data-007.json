@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:00:05.229292Z",
+  "generatedAt": "2026-12-03T03:13:55.915878Z",
   "salesarea": "restaurant",
   "store": {
     "code": "007",
@@ -802,8 +802,8 @@
           "name": "Svensk eplekake",
           "description": "Består av smuldrekake med marsipan, eplebiter, kanel og vaniljesaus.",
           "isSwedishClassic": false,
-          "regularPrice": 49,
-          "regularPriceFormatted": "49,-",
+          "regularPrice": 29,
+          "regularPriceFormatted": "29,-",
           "familyPrice": null,
           "familyPriceFormatted": null,
           "isNew": false,
