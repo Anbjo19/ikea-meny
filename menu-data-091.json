@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:41:47.568906Z",
+  "generatedAt": "2026-12-07T14:19:24.374447Z",
   "salesarea": "restaurant",
   "store": {
     "code": "091",
@@ -53,6 +53,33 @@
           ],
           "allergensTraces": [],
           "image": "https://iff-prd.aws.inter.ikea.net/api/205359ba-e0c8-4b51-90be-082994c3f390/8e6d2683-70d1-4fae-9979-f0b24c2efa06/500w"
+        },
+        {
+          "categorySlug": "breakfast",
+          "category": "Frokost",
+          "name": "Frokostbuffet",
+          "description": "Sett sammen favorittfrokosten din med 2 rundstykker og 6 valgfrie pålegg",
+          "isSwedishClassic": false,
+          "regularPrice": 59,
+          "regularPriceFormatted": "59,-",
+          "familyPrice": null,
+          "familyPriceFormatted": null,
+          "isNew": false,
+          "isBti": false,
+          "commercialLabel": null,
+          "allergens": [
+            "Gluten",
+            "Melk"
+          ],
+          "allergensTraces": [
+            "Egg",
+            "Sesam",
+            "Soyabønner",
+            "Mandler",
+            "Pekannøtter",
+            "Trenøtter"
+          ],
+          "image": "https://iff-prd.aws.inter.ikea.net/api/c86de975-4dfe-47dd-a4a5-0fd8f670e2ad/12e50236-a0fc-44c5-877f-471185225b95/500w"
         }
       ]
     },

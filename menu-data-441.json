@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:41:47.571180Z",
+  "generatedAt": "2026-12-07T14:19:24.376632Z",
   "salesarea": "restaurant",
   "store": {
     "code": "441",
@@ -34,30 +34,8 @@
         {
           "categorySlug": "breakfast",
           "category": "Frokost",
-          "name": "Frokostrundstykke",
-          "description": "Serveres med ost og agurk.",
-          "isSwedishClassic": false,
-          "regularPrice": 29,
-          "regularPriceFormatted": "29,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": true,
-          "commercialLabel": null,
-          "allergens": [
-            "Gluten",
-            "Melk",
-            "Sesam",
-            "Soyabønner"
-          ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/06efe673-2952-4c17-abeb-29622b196884/ac56f57b-6efc-4bb9-a399-8ebf8202ca07/500w"
-        },
-        {
-          "categorySlug": "breakfast",
-          "category": "Frokost",
-          "name": "Frokosttallerken",
-          "description": "Serveres med ost, skinke, egg, paprika, salat og rundstykke.",
+          "name": "Frokostbuffet",
+          "description": "Sett sammen favorittfrokosten din med 2 rundstykker og 6 valgfrie pålegg",
           "isSwedishClassic": false,
           "regularPrice": 59,
           "regularPriceFormatted": "59,-",
@@ -68,13 +46,17 @@
           "commercialLabel": null,
           "allergens": [
             "Gluten",
-            "Egg",
-            "Melk",
-            "Sesam",
-            "Soyabønner"
+            "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/23975eca-8a09-4d22-af33-99f307b30e58/4fcb5126-38f5-4123-bd2e-e6b330359801/500w"
+          "allergensTraces": [
+            "Egg",
+            "Sesam",
+            "Soyabønner",
+            "Mandler",
+            "Pekannøtter",
+            "Trenøtter"
+          ],
+          "image": "https://iff-prd.aws.inter.ikea.net/api/c86de975-4dfe-47dd-a4a5-0fd8f670e2ad/12e50236-a0fc-44c5-877f-471185225b95/500w"
         }
       ]
     },
