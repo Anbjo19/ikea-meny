@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:57:48.693942Z",
+  "generatedAt": "2026-12-09T17:26:29.372320Z",
   "salesarea": "restaurant",
   "store": {
     "code": "095",
@@ -10,27 +10,6 @@
       "slug": "breakfast",
       "name": "Frokost",
       "items": [
-        {
-          "categorySlug": "breakfast",
-          "category": "Frokost",
-          "name": "Engelsk Frokost",
-          "description": "Engelsk frokost serveres med eggerøre, bacon, pølse, tomatbønner, potetbåter, cherry tomater, sjampinjong og hvitløksbrød.",
-          "isSwedishClassic": false,
-          "regularPrice": null,
-          "regularPriceFormatted": null,
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": false,
-          "commercialLabel": null,
-          "allergens": [
-            "Gluten",
-            "Egg",
-            "Melk"
-          ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/23a9efbb-3497-4dbc-ab8a-79a71459edad/352f3736-c8e8-4351-883a-22cc1746295b/500w"
-        },
         {
           "categorySlug": "breakfast",
           "category": "Frokost",
