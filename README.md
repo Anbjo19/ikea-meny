@@ -232,6 +232,11 @@ uten at noe må publiseres på nytt.
   ligger i IKEAs data for det. I dag: Pinnekjøtt i Ringsaker (390).
   Regler i `hide` leses av selve siden og krever at skjermen har lastet
   siden på nytt (hvert sjette time) før nye funksjoner som `stores` virker.
+- **`familyPriceInData`** legger en IKEA Family-pris på en rett (`name`, hele
+  rettenavnet) i butikkene i `stores`, når et tilbud mangler i IKEAs data.
+  Har IKEA selv en Family-pris på retten, brukes IKEAs. Legg til `until`
+  (første dato tilbudet ikke skal vises) når sluttdatoen er kjent. I dag:
+  Frokostbuffet til 29,- på Slependen (091) og Åsane (441), uten sluttdato.
 
 Vil du se hvordan tavlen blir en bestemt dag, legg `&today=2026-11-01` på
 adressen. Mangler regelfilen eller kan den ikke leses, vises menyen uten

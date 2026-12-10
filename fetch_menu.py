@@ -392,10 +392,10 @@ def report_unused_overrides() -> None:
 DISPLAY_RULES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "display-rules.json")
 
 
-def load_hide_in_data() -> list[dict]:
+def load_data_rules(key: str) -> list[dict]:
     try:
         with open(DISPLAY_RULES_PATH, encoding="utf-8") as f:
-            return json.load(f).get("hideInData", [])
+            return json.load(f).get(key, [])
     except FileNotFoundError:
         return []
     except (ValueError, OSError) as e:
@@ -403,7 +403,7 @@ def load_hide_in_data() -> list[dict]:
         return []
 
 
-HIDE_IN_DATA = load_hide_in_data()
+HIDE_IN_DATA = load_data_rules("hideInData")
 
 
 def is_hidden_in_data(title: str, store_code: str | None) -> bool:
@@ -415,6 +415,26 @@ def is_hidden_in_data(title: str, store_code: str | None) -> bool:
         if any(str(n).lower() in t for n in rule.get("names") or []):
             return True
     return False
+
+
+# --- Family-tilbud som mangler i IKEAs data -------------------------------
+# "familyPriceInData" i display-rules.json legger en IKEA Family-pris på en
+# rett i bestemte butikker. Brukes KUN når IKEA ikke selv har en Family-pris
+# på retten, så IKEAs pris tar over av seg selv hvis den dukker opp.
+FAMILY_PRICE_IN_DATA = load_data_rules("familyPriceInData")
+
+
+def family_price_override(title: str, store_code: str | None) -> float | None:
+    today = datetime.date.today().isoformat()
+    for rule in FAMILY_PRICE_IN_DATA:
+        if str(rule.get("name", "")).lower() != title.lower():
+            continue
+        if str(store_code) not in [str(x) for x in rule.get("stores") or []]:
+            continue
+        if rule.get("until") and today >= rule["until"]:
+            continue
+        return rule.get("familyPrice")
+    return None
 
 
 def fetch_listing(salesarea: str) -> tuple[str, dict]:
@@ -485,6 +505,13 @@ def build_menu_from_listing(
         raw_description = re.sub(r"\s+", " ", (item.get("shortDescription") or "")).strip()
         description, is_swedish_classic = strip_swedish_classic_marker(raw_description)
         title, description = apply_text_overrides((item.get("title") or "").strip(), description)
+
+        if family_price is None:
+            offer = family_price_override(title, store_code)
+            # Et "tilbud" som ikke er billigere enn ordinær pris vises ikke.
+            if offer is not None and regular_price is not None and offer < regular_price:
+                family_price = offer
+                print(f"  (la til Family-pris {format_price(offer)} på {title} via familyPriceInData)")
 
         allergens, allergens_traces = extract_allergens(item, allergen_dict)
 

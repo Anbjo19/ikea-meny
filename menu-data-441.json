@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:26:29.373313Z",
+  "generatedAt": "2026-12-10T10:58:19.075791Z",
   "salesarea": "restaurant",
   "store": {
     "code": "441",
@@ -18,8 +18,8 @@
           "isSwedishClassic": false,
           "regularPrice": 59,
           "regularPriceFormatted": "59,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
+          "familyPrice": 29,
+          "familyPriceFormatted": "29,-",
           "isNew": false,
           "isBti": false,
           "commercialLabel": null,
