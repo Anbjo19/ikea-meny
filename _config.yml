@@ -1,0 +1,9 @@
+# GitHub Pages: publiser bare det skjermene trenger. Filene under ligger
+# fortsatt i repoet, men serveres ikke på nettsiden.
+exclude:
+  - README.md
+  - fetch_menu.py
+  - fetch_menu.py.txt
+  - download-ikea-assets.sh
+  - text-overrides.json
+  - stores.json

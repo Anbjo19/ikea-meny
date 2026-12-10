@@ -28,8 +28,7 @@
             "Egg",
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/00cdbd74-359d-4be4-b21a-3d3442369a50/c7118401-ca07-4d4c-9441-ce7fbccf9c50/500w"
+          "allergensTraces": []
         }
       ]
     },
@@ -54,8 +53,7 @@
             "Gluten",
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/50685e76-1b01-46a8-8513-ad5a24602de9/3828c10c-28fe-4a05-84af-e460123bb6cd/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "desserts-pastries",
@@ -77,8 +75,7 @@
           ],
           "allergensTraces": [
             "Soyabønner"
-          ],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/57f17d9e-a363-4861-8f4c-1d0398a34012/0d2cb5ad-4ba7-4cc7-b39c-06b2dcc9a78c/500w"
+          ]
         }
       ]
     },
@@ -100,8 +97,7 @@
           "isBti": false,
           "commercialLabel": null,
           "allergens": [],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/2116ad98-4268-47a4-a4bd-e463a57dd2e3/8ab8c8a2-afd9-4730-819f-f16049cfdab6/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "hot-beverages",
@@ -117,8 +113,7 @@
           "isBti": false,
           "commercialLabel": null,
           "allergens": [],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/d9ecd4e4-752f-40b1-88d0-826aefe3a11a/5d966a3b-2150-4198-af2e-79039a9462cd/500w"
+          "allergensTraces": []
         }
       ]
     },
@@ -140,8 +135,7 @@
           "isBti": false,
           "commercialLabel": null,
           "allergens": [],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/9f98991d-6231-4f15-9d6d-2bb1166be848/0a836800-67a1-482c-adc0-8809da1694fa/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "cold-beverages",
@@ -157,8 +151,7 @@
           "isBti": false,
           "commercialLabel": null,
           "allergens": [],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/ccbd7918-4137-4956-9316-2436cc3f6929/e10118db-4bc7-4ff8-986c-55c33060e1a2/500w"
+          "allergensTraces": []
         }
       ]
     }

@@ -29,8 +29,7 @@
             "Sesam",
             "Soyabønner"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/06efe673-2952-4c17-abeb-29622b196884/ac56f57b-6efc-4bb9-a399-8ebf8202ca07/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "breakfast",
@@ -52,8 +51,7 @@
             "Sesam",
             "Soyabønner"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/23975eca-8a09-4d22-af33-99f307b30e58/4fcb5126-38f5-4123-bd2e-e6b330359801/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "breakfast",
@@ -76,8 +74,7 @@
           ],
           "allergensTraces": [
             "Sesam"
-          ],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/5fda20d0-223a-40df-95fd-c544d5315374/57b033b3-cb95-4ba9-b722-a12b9e285d94/500w"
+          ]
         }
       ]
     },
@@ -102,8 +99,7 @@
             "Gluten",
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/d0166019-7cc7-48ed-b0f4-0f7cc40ea468/668c29cd-3a06-4cd5-b28c-78e76a6b3b21/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "mains",
@@ -123,8 +119,7 @@
             "Egg",
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/bd437ac3-6b95-4da5-935d-d77383990a0f/b71ab245-29bd-4840-934b-50cee6762760/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "mains",
@@ -143,8 +138,7 @@
             "Melk",
             "Sennep"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/5d045aa9-5238-4fb6-beb8-504a012289d0/86f5166e-83e4-4733-8dd8-5c649d771edf/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "mains",
@@ -163,8 +157,7 @@
             "Melk",
             "Sennep"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/07c99e0a-f41e-4688-ada0-c3a20f1d1349/ad8c6dd9-24dd-4d6c-95f3-8b3d4b86b3bb/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "mains",
@@ -184,8 +177,7 @@
             "Egg",
             "Sennep"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/7829056e-6b13-4e63-b03e-c4fc93f62224/86b077a8-974d-41ae-93b8-e407b3eab4f5/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "mains",
@@ -207,8 +199,7 @@
             "Melk",
             "Soyabønner"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/e5e9ceab-92c4-4e80-b670-1b3d356bc74d/d4e52ed2-06b4-4a22-8c1b-ede2193f2478/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "mains",
@@ -231,8 +222,7 @@
           ],
           "allergensTraces": [
             "Soyabønner"
-          ],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/dea0526b-8076-4369-8181-45a8a09de196/494ea948-73df-4f8b-a668-30cfc249f8f1/500w"
+          ]
         }
       ]
     },
@@ -258,8 +248,7 @@
             "Egg",
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/102ef69a-9b80-43d0-b4db-df3aff3c4bf7/b9233a6b-2fb2-4543-86b4-ad3ac2c1138d/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "childrens-menu",
@@ -279,8 +268,7 @@
             "Egg",
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/b58e84a2-5b78-4db6-8d24-ba1b6b926ab8/d3a8b11e-52ea-47e2-845f-9f57f0229747/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "childrens-menu",
@@ -299,8 +287,7 @@
             "Gluten",
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/ebb6478d-9bf8-4b55-b63f-42d9ed023916/97d88735-1697-499b-9fd2-407af5150bf3/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "childrens-menu",
@@ -320,8 +307,7 @@
             "Egg",
             "Sennep"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/8f3bc13e-374b-41bb-ba22-c966dedf4834/4a9955cc-48c3-4dce-90ca-5cc0d110d857/500w"
+          "allergensTraces": []
         }
       ]
     },
@@ -347,8 +333,7 @@
             "Egg",
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/00cdbd74-359d-4be4-b21a-3d3442369a50/c7118401-ca07-4d4c-9441-ce7fbccf9c50/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "sandwiches-wraps",
@@ -370,8 +355,7 @@
             "Bløtdyr",
             "Sennep"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/db00b69c-d6bd-4e77-a4a2-1ca935f2c09a/a00df057-5a4b-44f3-9f0e-11dbfae9036f/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "sandwiches-wraps",
@@ -391,8 +375,7 @@
             "Fisk",
             "Sennep"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/2b38df26-2783-4bbb-ac1d-97f6f265ef60/3f37b65c-690f-4e55-9462-d111fed1227a/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "sandwiches-wraps",
@@ -412,8 +395,7 @@
             "Egg",
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/04db9fee-a0fc-4af6-b4f0-7da8c45df2ad/6d1b3302-0fd8-422e-981d-47d00338d333/500w"
+          "allergensTraces": []
         }
       ]
     },
@@ -437,8 +419,7 @@
           "allergens": [
             "Selleri"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/f6012796-4d95-464c-8169-c165ab6977e7/79d91179-e5a5-499b-a2ca-2d52cab4875b/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "cold-starter",
@@ -457,8 +438,7 @@
             "Fisk",
             "Sennep"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/1471d626-3723-4d2f-93d4-d9285546f9c4/4b52e312-5bf7-4093-8560-fd7fc249cd17/500w"
+          "allergensTraces": []
         }
       ]
     },
@@ -485,8 +465,7 @@
             "Melk",
             "Sennep"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/5af2e27b-e797-41e5-b24a-bce8838ab3bd/527d26ae-b063-4030-9c36-0b854f004974/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "salads",
@@ -505,8 +484,7 @@
             "Melk",
             "Sulfitt"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/180bb61f-f0e1-48e9-95e7-15e0cffb9588/15c11020-ca0d-4523-a523-658103dbd840/500w"
+          "allergensTraces": []
         }
       ]
     },
@@ -531,8 +509,7 @@
             "Gluten",
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/5499c6ff-61d7-40f6-8c1e-cab742bc0e3a/2b01c1c9-0f77-48b8-ad6e-2d50c1700873/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "side-dishes",
@@ -558,8 +535,7 @@
             "Mandler",
             "Pekannøtter",
             "Trenøtter"
-          ],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/8ae0b8e4-6945-40f2-92ed-921a8a3a5727/26f36270-cdb2-4ee8-8c12-bad53b0fd940/500w"
+          ]
         },
         {
           "categorySlug": "side-dishes",
@@ -585,8 +561,7 @@
             "Mandler",
             "Pekannøtter",
             "Trenøtter"
-          ],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/59db4503-4b50-4366-b146-7d6ed539ec01/f703b4e0-9d47-4a11-97eb-303d6f880b55/500w"
+          ]
         }
       ]
     },
@@ -610,8 +585,7 @@
           "allergens": [
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/5695f0de-cb6d-4019-b81e-9dc5f8a1fbb6/34c26c3d-bcd6-415a-a16d-e23e9c04afb4/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "desserts-pastries",
@@ -631,8 +605,7 @@
             "Melk",
             "Soyabønner"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/ecfea507-544e-4e12-b239-505345af081e/e724584a-ae76-4ca3-8927-62db65def0a0/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "desserts-pastries",
@@ -650,8 +623,7 @@
           "allergens": [
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/3bea9970-621b-41c5-b331-f5c8087d68fe/7438c6a1-980b-41ba-90e1-f7c0c4cc5836/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "desserts-pastries",
@@ -673,8 +645,7 @@
             "Mandler",
             "Trenøtter"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/eda854c4-55c0-4356-acec-1ca60518e0ea/e3e46786-643d-42b2-907e-6d5f844bdf27/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "desserts-pastries",
@@ -693,8 +664,7 @@
             "Gluten",
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/50685e76-1b01-46a8-8513-ad5a24602de9/3828c10c-28fe-4a05-84af-e460123bb6cd/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "desserts-pastries",
@@ -714,8 +684,7 @@
             "Egg",
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/c929dcec-06da-465a-811c-aa544131294c/0008f7e5-a067-474b-9968-6313bc71ff69/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "desserts-pastries",
@@ -734,8 +703,7 @@
             "Gluten",
             "Egg"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/01c50a61-ebbe-4b07-869b-c46e84428a80/5e4fc910-c982-4f33-9149-079270f7402e/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "desserts-pastries",
@@ -757,8 +725,7 @@
           ],
           "allergensTraces": [
             "Soyabønner"
-          ],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/57f17d9e-a363-4861-8f4c-1d0398a34012/0d2cb5ad-4ba7-4cc7-b39c-06b2dcc9a78c/500w"
+          ]
         },
         {
           "categorySlug": "desserts-pastries",
@@ -778,8 +745,7 @@
             "Mandler",
             "Trenøtter"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/dcc14f4d-9700-4be7-845e-29f310aacbfd/894967ae-b4d2-42fd-99f5-1c5a705b10d5/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "desserts-pastries",
@@ -801,8 +767,7 @@
             "Mandler",
             "Trenøtter"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/9f72d24c-1a2b-4436-bd47-45d9a944fd69/21c469d1-543e-4fb7-997f-f4e9b8b12695/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "desserts-pastries",
@@ -822,8 +787,7 @@
             "Egg",
             "Melk"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/bb1bd21e-b0e0-4622-973a-73296302b550/d7bb8294-7644-4e83-8464-d604513de7fb/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "desserts-pastries",
@@ -842,8 +806,7 @@
             "Gluten",
             "Egg"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/f163c47c-9acd-413d-b2e7-c1c181b3c8ab/7763877d-7518-4fb2-9a0f-b4343def3da3/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "desserts-pastries",
@@ -865,8 +828,7 @@
             "Mandler",
             "Trenøtter"
           ],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/1f177ac1-21a7-4863-bd78-799230ddc255/01684eb4-651f-441c-bc38-15f0d824b06b/500w"
+          "allergensTraces": []
         }
       ]
     },
@@ -888,8 +850,7 @@
           "isBti": false,
           "commercialLabel": null,
           "allergens": [],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/2116ad98-4268-47a4-a4bd-e463a57dd2e3/8ab8c8a2-afd9-4730-819f-f16049cfdab6/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "hot-beverages",
@@ -905,8 +866,7 @@
           "isBti": false,
           "commercialLabel": null,
           "allergens": [],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/d9ecd4e4-752f-40b1-88d0-826aefe3a11a/5d966a3b-2150-4198-af2e-79039a9462cd/500w"
+          "allergensTraces": []
         }
       ]
     },
@@ -928,8 +888,7 @@
           "isBti": false,
           "commercialLabel": null,
           "allergens": [],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/9f98991d-6231-4f15-9d6d-2bb1166be848/0a836800-67a1-482c-adc0-8809da1694fa/500w"
+          "allergensTraces": []
         },
         {
           "categorySlug": "cold-beverages",
@@ -945,8 +904,7 @@
           "isBti": false,
           "commercialLabel": null,
           "allergens": [],
-          "allergensTraces": [],
-          "image": "https://iff-prd.aws.inter.ikea.net/api/ccbd7918-4137-4956-9316-2436cc3f6929/e10118db-4bc7-4ff8-986c-55c33060e1a2/500w"
+          "allergensTraces": []
         }
       ]
     }

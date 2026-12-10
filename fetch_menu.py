@@ -481,8 +481,6 @@ def build_menu_from_listing(
         if fetch_labels:
             label = get_commercial_label(build_id, salesarea, item.get("id"))
 
-        image = item.get("mainImage") or {}
-        image_url = (image.get("sizes") or {}).get("500w") or image.get("url")
 
         raw_description = re.sub(r"\s+", " ", (item.get("shortDescription") or "")).strip()
         description, is_swedish_classic = strip_swedish_classic_marker(raw_description)
@@ -506,7 +504,6 @@ def build_menu_from_listing(
                 "commercialLabel": label,
                 "allergens": allergens,
                 "allergensTraces": allergens_traces,
-                "image": image_url,
             }
         )
 

@@ -252,6 +252,12 @@ seg selv. Overstyringer kan altså aldri overskrive en tekst IKEA har rettet.
 `fetch_menu.py --all-stores` skriver ut hvor mange som ble brukt, og navngir
 dem som ikke lenger treffer, så de kan fjernes fra filen.
 
+## Hva nettsiden publiserer
+
+`_config.yml` holder skript, dokumentasjon og hjelpefiler utenfor den
+publiserte nettsiden. Legger du til en fil som skjermene skal hente, må den
+ikke stå i `exclude`-listen der.
+
 ## Ekte IKEA-prislapp ("BTI")
 
 På ikea.com får enkelte retter en gul prislapp med et lite rødt "skygge"-
