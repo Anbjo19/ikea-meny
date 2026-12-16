@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:54:06.666896Z",
+  "generatedAt": "2026-12-16T14:56:40.112913Z",
   "salesarea": "restaurant",
   "store": {
     "code": "091",
@@ -10,27 +10,6 @@
       "slug": "breakfast",
       "name": "Frokost",
       "items": [
-        {
-          "categorySlug": "breakfast",
-          "category": "Frokost",
-          "name": "Frokostrundstykke",
-          "description": "Serveres med ost og agurk.",
-          "isSwedishClassic": false,
-          "regularPrice": 29,
-          "regularPriceFormatted": "29,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": true,
-          "commercialLabel": null,
-          "allergens": [
-            "Gluten",
-            "Melk",
-            "Sesam",
-            "Soyabønner"
-          ],
-          "allergensTraces": []
-        },
         {
           "categorySlug": "breakfast",
           "category": "Frokost",
@@ -742,6 +721,31 @@
           "isBti": false,
           "commercialLabel": null,
           "allergens": [],
+          "allergensTraces": []
+        }
+      ]
+    },
+    {
+      "slug": "soups",
+      "name": "Supper",
+      "items": [
+        {
+          "categorySlug": "soups",
+          "category": "Supper",
+          "name": "Tomatsuppe med paprika smak",
+          "description": "Tomatsuppe",
+          "isSwedishClassic": false,
+          "regularPrice": 39,
+          "regularPriceFormatted": "39,-",
+          "familyPrice": null,
+          "familyPriceFormatted": null,
+          "isNew": false,
+          "isBti": false,
+          "commercialLabel": null,
+          "allergens": [
+            "Selleri",
+            "Melk"
+          ],
           "allergensTraces": []
         }
       ]

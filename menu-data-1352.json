@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:54:06.677807Z",
+  "generatedAt": "2026-12-16T14:56:40.121152Z",
   "salesarea": "restaurant",
   "store": {
     "code": "1352",
@@ -111,6 +111,31 @@
       ]
     },
     {
+      "slug": "soups",
+      "name": "Supper",
+      "items": [
+        {
+          "categorySlug": "soups",
+          "category": "Supper",
+          "name": "Tomatsuppe med paprika smak",
+          "description": "Tomatsuppe",
+          "isSwedishClassic": false,
+          "regularPrice": 39,
+          "regularPriceFormatted": "39,-",
+          "familyPrice": null,
+          "familyPriceFormatted": null,
+          "isNew": false,
+          "isBti": false,
+          "commercialLabel": null,
+          "allergens": [
+            "Selleri",
+            "Melk"
+          ],
+          "allergensTraces": []
+        }
+      ]
+    },
+    {
       "slug": "cold-beverages",
       "name": "Kalde drikker",
       "items": [
@@ -118,7 +143,7 @@
           "categorySlug": "cold-beverages",
           "category": "Kalde drikker",
           "name": "Hamar Julebrus 0,5L",
-          "description": "Hamar Lillehammer julebrus er synonymt med jul. Norges mest populære og svært tradisjonelle julebrus er en folkefavoritt vi forvalter med stor respekt. Jul er tiden for kos, og da kommer Hamar Lillehammer Julebrus til sin fulle rett. Med sin karakteristiske smak av champagnebrus og juleminner er den en sikker vinner når julen nærmer seg.",
+          "description": "Julebrus fra Hamar",
           "isSwedishClassic": false,
           "regularPrice": 35,
           "regularPriceFormatted": "35,-",
