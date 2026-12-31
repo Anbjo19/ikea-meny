@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:22:36.982238Z",
+  "generatedAt": "2026-12-31T11:41:15.559464Z",
   "salesarea": "restaurant",
   "store": {
     "code": "126",
@@ -116,62 +116,6 @@
             "Gluten",
             "Egg",
             "Melk"
-          ],
-          "allergensTraces": []
-        },
-        {
-          "categorySlug": "mains",
-          "category": "Hovedretter",
-          "name": "Juletallerken",
-          "description": "Serveres med ribbe, medisterkaker, poteter, rødkål og saus",
-          "isSwedishClassic": false,
-          "regularPrice": 249,
-          "regularPriceFormatted": "249,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": false,
-          "commercialLabel": null,
-          "allergens": [
-            "Melk",
-            "Sennep"
-          ],
-          "allergensTraces": []
-        },
-        {
-          "categorySlug": "mains",
-          "category": "Hovedretter",
-          "name": "Pinnekjøtt",
-          "description": "med stekte poteter og rotmos",
-          "isSwedishClassic": false,
-          "regularPrice": 299,
-          "regularPriceFormatted": "299,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": false,
-          "commercialLabel": null,
-          "allergens": [
-            "Melk"
-          ],
-          "allergensTraces": []
-        },
-        {
-          "categorySlug": "mains",
-          "category": "Hovedretter",
-          "name": "Ribbetallerken",
-          "description": "med ribbe, rødkål, stekte poteter og saus",
-          "isSwedishClassic": false,
-          "regularPrice": 229,
-          "regularPriceFormatted": "229,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": false,
-          "commercialLabel": null,
-          "allergens": [
-            "Melk",
-            "Sennep"
           ],
           "allergensTraces": []
         },
@@ -646,24 +590,6 @@
         {
           "categorySlug": "desserts-pastries",
           "category": "Bakverk, desserter og småkaker",
-          "name": "Riskrem",
-          "description": "med rød saus",
-          "isSwedishClassic": false,
-          "regularPrice": 39,
-          "regularPriceFormatted": "39,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": false,
-          "commercialLabel": null,
-          "allergens": [
-            "Melk"
-          ],
-          "allergensTraces": []
-        },
-        {
-          "categorySlug": "desserts-pastries",
-          "category": "Bakverk, desserter og småkaker",
           "name": "Daimkake",
           "description": "Består av mandelkakebunn med kremfyll og daim.",
           "isSwedishClassic": false,
@@ -905,44 +831,6 @@
             "Selleri",
             "Melk"
           ],
-          "allergensTraces": []
-        }
-      ]
-    },
-    {
-      "slug": "cold-beverages",
-      "name": "Kalde drikker",
-      "items": [
-        {
-          "categorySlug": "cold-beverages",
-          "category": "Kalde drikker",
-          "name": "Hamar Julebrus 0,5L",
-          "description": "Julebrus fra Hamar",
-          "isSwedishClassic": false,
-          "regularPrice": 35,
-          "regularPriceFormatted": "35,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": false,
-          "commercialLabel": null,
-          "allergens": [],
-          "allergensTraces": []
-        },
-        {
-          "categorySlug": "cold-beverages",
-          "category": "Kalde drikker",
-          "name": "Hamar Julebrus Lett 0,33",
-          "description": "Norges største sukkerfrie julebrus",
-          "isSwedishClassic": false,
-          "regularPrice": 29,
-          "regularPriceFormatted": "29,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": false,
-          "commercialLabel": null,
-          "allergens": [],
           "allergensTraces": []
         }
       ]

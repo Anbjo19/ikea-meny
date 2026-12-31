@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:22:36.992430Z",
+  "generatedAt": "2026-12-31T11:41:15.562467Z",
   "salesarea": "restaurant",
   "store": {
     "code": "1352",
@@ -131,28 +131,6 @@
             "Selleri",
             "Melk"
           ],
-          "allergensTraces": []
-        }
-      ]
-    },
-    {
-      "slug": "cold-beverages",
-      "name": "Kalde drikker",
-      "items": [
-        {
-          "categorySlug": "cold-beverages",
-          "category": "Kalde drikker",
-          "name": "Hamar Julebrus 0,5L",
-          "description": "Julebrus fra Hamar",
-          "isSwedishClassic": false,
-          "regularPrice": 35,
-          "regularPriceFormatted": "35,-",
-          "familyPrice": null,
-          "familyPriceFormatted": null,
-          "isNew": false,
-          "isBti": false,
-          "commercialLabel": null,
-          "allergens": [],
           "allergensTraces": []
         }
       ]
